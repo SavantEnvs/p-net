@@ -1,0 +1,9 @@
+project: savantenvs/p-net
+target: fuzz-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_file
+    libfuzzer: true
+    timeout: 5
